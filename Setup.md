@@ -1,1 +1,1 @@
-Clone this repo into your squeak image. Then run `IPTTutorial open.`
+Clone this repo into your squeak image. Then run `IPTTutorial open.`.
