@@ -8,3 +8,5 @@ On Class side each level needs to have the following methods:
 On instance side are the tests for each of the methods in this level.
 
 Each method needs to be initialized beforehand via an Asset in the AssetLoader. Only methods that are in IPTBall, IPTGame or IPTPlayer should be changed.
+
+When adding a new method into the assets, do not forget to list the file in methodIndex.txt too!
