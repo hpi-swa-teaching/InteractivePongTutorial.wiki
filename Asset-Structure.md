@@ -1,4 +1,4 @@
-CodePieces/ClassName/methodselector.txt
+assets/CodePieces/ClassName/methodselector.txt
 
 In a file:
 method head
