@@ -9,6 +9,7 @@
 - Initial state:
     - Game with constructor, grey Background in initialize
 - Explain:
+
     - UI Elements: Squeaky has hints, reset and solution buttons, home to chapter view, play starts game (again)
     - Navigation through classes
     - what Game initialize does and besticky, Game is a Morph, has basic Morph methods
