@@ -34,12 +34,15 @@
 - Newly Visible Classes and Methods:
     - Ball>>step, stepTime, speed, turnHorizontal, turnVertical
 - Initial state:
-    - step empty, stepTime is set, speed is no instance var
+    - step empty, stepTime is set
 - Explain/Task:
-    - Create instance var speed
     - set speed in initialize to default speed in x and y direction (hint: point with x @ y)
     - update position in step by adding speed
     - negate x/y respectively in turnHor/turnVert
+- Tips:
+    - Point with x @ y
+ - negate with aNumber negated 
+
 
 ### Level 04: Wall collision
 
