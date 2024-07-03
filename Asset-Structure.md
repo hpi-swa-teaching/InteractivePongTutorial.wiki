@@ -32,4 +32,5 @@ Initial code
 Solution code
 
 °°°°°
+
 Dont forget to add you finished Assets to /assets/methodIndex.txt. A CodePiece for it will then be automatically created.
