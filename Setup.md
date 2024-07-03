@@ -1,1 +1,3 @@
-Clone this repo via the built-in `Git Browser`. Hit `Load changes`. Then run `IPT open.` in the workspace.
+- Clone this repo via the built-in `Git Browser`.
+- Hit `Load changes`.
+- Then run `IPT open.` in the workspace.
