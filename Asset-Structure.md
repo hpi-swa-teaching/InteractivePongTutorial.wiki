@@ -1,4 +1,18 @@
-All our CodePieces (The methods that are displayed in the Levels and can be changed) are loaded from files in the GitAssetLoader.
+All `CodePieces` (The methods that are displayed in the Levels and can be changed) are loaded from files in the GitAssetLoader.
+
+
+## CodeVariant
+For each method in the game, you define multiple `CodeVariant`s.
+
+It contains:
+- `initialCode`: The code that is displayed at the beginning of the level. When hitting the Reset button, the user code will be replaced with this code
+- `solutionCode`: This acts as a guide if the user is stuck and presses the Show Solution button. The user code is not assessed by this. For user code assessment, refer to [Adding a new Level](Adding-a-new-Level).
+
+For each `CodeVariant` you define from with level onwards it is used. If a 'newer' `CodeVariant` exists for a game method, this is used instead.
+
+
+## Defining CodeVariants
+
 The structure of the files is:
 
 method head
