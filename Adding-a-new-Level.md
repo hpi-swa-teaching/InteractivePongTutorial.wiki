@@ -2,7 +2,7 @@ Every level is a subclass of `IPTLevel`, which in turn is a `TestCase` subclass.
 
 
 ## Naming Convention
-Level classes have the naming convention `IPTLevel[Chapter number][Level number]`. So the class of the third level in chapter two is named ÌPTLevel0203`.
+Level classes have the naming convention `IPTLevel[Chapter number][Level number]`. So the class of the third level in chapter two is named `IPTLevel0203`.
 
 ## Static info
 Each level implements the following class methods:
