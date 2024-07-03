@@ -13,7 +13,9 @@ For each `CodeVariant` you define from with level onwards it is used. If a 'newe
 
 ## Defining CodeVariants
 
-The structure of the files is:
+The separator for this file format is `°` (the degrees symbol).
+
+The structure of the files is as follows.
 
 method head
 
