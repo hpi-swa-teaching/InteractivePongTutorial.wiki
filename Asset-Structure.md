@@ -38,7 +38,7 @@ The structure of the files is as follows.
 
 - `Chapter number`
 
-- `Chapter number`
+- `Level number`
 
 - `°°`
 
