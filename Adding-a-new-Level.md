@@ -1,12 +1,14 @@
-Every Level is a subclass of IPTLevel, which is a testCase subclass. 
-On Class side each level needs to have the following methods:
-- asString which contains the name
-- levelIndex 
-- visibleCodePieces, a Dictionary that contains the methods that are visible in this level
-- description, a String that is displayed in the ChapterView
-- explanations, a dictionary of strings, that are displayed in the explanationBox in the Browser
-On instance side are the tests for each of the methods in this level.
+Every level is a subclass of `IPTLevel`, which in turn is a `TestCase` subclass. 
 
-Each method needs to be initialized beforehand via an Asset in the AssetLoader. Only methods that are in IPTBall, IPTGame or IPTPlayer should be changed.
+Each level implements the following class methods:
+- `asString`: String that contains the name of the level
+- `levelIndex`: The position of the level within its chapter
+- `visibleCodePieces`: A dictionary that contains the methods that are visible in this level
+- `description`, a string that is displayed in the ChapterView
+- `explanations`, a collection of strings, that are displayed in the explanationBox in the IPTBrowser
 
-When adding a new method into the assets, do not forget to list the file in methodIndex.txt too!
+Furthermore, your level class contains instance methods, that test the user-written code. Add those methods to the category levelTests. The tests are then automatically executed when the user runs their code.
+
+Each game method needs to be initialized beforehand via an asset. Change the assets as needed. Refer to the [Asset Structure](Asset-Structure).
+
+When adding a new method into the assets, do not forget to list the file in `methodIndex.txt` too!
