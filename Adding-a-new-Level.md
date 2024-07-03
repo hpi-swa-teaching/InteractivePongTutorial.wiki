@@ -9,8 +9,8 @@ Each level implements the following class methods:
 - `asString`: String that contains the name of the level
 - `levelIndex`: The position of the level within its chapter
 - `visibleCodePieces`: A dictionary that contains the methods that are visible in this level
-- `description`, a string that is displayed in the ChapterView
-- `explanations`, a collection of strings, that are displayed in the explanationBox in the IPTBrowser
+- `description`: a string that is displayed in the ChapterView
+- `explanations`: a collection of strings, that are displayed in the explanationBox in the IPTBrowser
 
 ## Testing the user code
 Furthermore, your level class contains instance methods, that test the user-written code. Add those methods to the category levelTests. The tests are then automatically executed when the user runs their code.
