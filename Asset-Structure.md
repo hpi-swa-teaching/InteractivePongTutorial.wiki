@@ -11,13 +11,22 @@ It contains:
 For each `CodeVariant` you define from with level onwards it is used. If a 'newer' `CodeVariant` exists for a game method, this is used instead.
 
 
-## Defining CodeVariants
+## Defining CodePiece
+
+We define all CodeVariants for a CodePiece in a single plaintext file.
 
 The separator for this file format is `°` (the degrees symbol).
 
 The structure of the files is as follows.
 
-method head
+- method head (this is set per-CodePiece and cannot be changed in a CodeVariant) 
+
+- CodeVariant
+
+- CodeVariant
+
+- ...
+
 
 °°°°° "This separates the variants (CodePieces for different Levels)"
 
