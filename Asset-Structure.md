@@ -11,7 +11,7 @@ It contains:
 For each `CodeVariant` you define from with level onwards it is used. If a 'newer' `CodeVariant` exists for a game method, this is used instead.
 
 
-## Defining CodePiece
+## Defining a CodePiece
 
 We define all CodeVariants for a CodePiece in a single plaintext file.
 
@@ -21,6 +21,8 @@ The structure of the files is as follows.
 
 - method head (this is set per-CodePiece and cannot be changed in a CodeVariant) 
 
+- `°°°°°` (separator five times)
+
 - CodeVariant
 
 - CodeVariant
@@ -28,34 +30,20 @@ The structure of the files is as follows.
 - ...
 
 
-°°°°° "This separates the variants (CodePieces for different Levels)"
+## Defining a CodeVariant
 
-ChapterNumber
+- ChapterNumber
 
-LevelIndex
+- LevelIndex
 
-°°
+- Those two define from which level onwards this CodeVariant is used. 
 
-Initial code
+- `°°`
 
-°°
+- `initialCode`
 
-Solution code
+- `°°`
 
-°°°°° "Here a new variant begins"
-
-ChapterNumber
-
-LevelIndex
-
-°°
-
-Initial code
-
-°°
-
-Solution code
-
-°°°°°
+- `solutionCode`
 
 Dont forget to add you finished Assets to /assets/methodIndex.txt. A CodePiece for it will then be automatically created.
