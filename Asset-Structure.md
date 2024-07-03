@@ -8,7 +8,7 @@ It contains:
 - `initialCode`: The code that is displayed at the beginning of the level. When hitting the Reset button, the user code will be replaced with this code
 - `solutionCode`: This acts as a guide if the user is stuck and presses the Show Solution button. The user code is not assessed by this. For user code assessment, refer to [Adding a new Level](Adding-a-new-Level).
 
-For each `CodeVariant` you define from with level onwards it is used. If a 'newer' `CodeVariant` exists for a game method, this is used instead.
+For each `CodeVariant`, you set a `Chapter number` and `Level number` that refer to a level, from which onwards the CodeVariant is used. If a 'newer' `CodeVariant` exists for a game method, this is used instead.
 
 
 ## Defining a CodePiece
@@ -25,18 +25,20 @@ The structure of the files is as follows.
 
 - CodeVariant
 
+- `°°°°°` (separator five times)
+
 - CodeVariant
 
 - ...
 
+- `°°°°°` (separator five times)
+
 
 ## Defining a CodeVariant
 
-- ChapterNumber
+- `Chapter number`
 
-- LevelIndex
-
-- Those two define from which level onwards this CodeVariant is used. 
+- `Chapter number`
 
 - `°°`
 
@@ -46,4 +48,7 @@ The structure of the files is as follows.
 
 - `solutionCode`
 
-Dont forget to add you finished Assets to /assets/methodIndex.txt. A CodePiece for it will then be automatically created.
+
+## Adding a new `CodePiece`
+
+Don't forget to add your new assets to /assets/methodIndex.txt. A CodePiece for it will then be automatically created.
