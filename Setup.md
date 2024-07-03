@@ -1,1 +1,1 @@
-Clone this repo into your squeak image. Then run `IPT open.`.
+Clone this repo via the built-in `Git Browser`. Hit `Load changes`. Then run `IPT open.` in the workspace.
