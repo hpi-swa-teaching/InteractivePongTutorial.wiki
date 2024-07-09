@@ -2,7 +2,7 @@ All `CodePieces` (The methods that are displayed in the Levels and can be change
 
 
 ## CodeVariant
-For each method in the game, you define multiple `CodeVariant`s.
+For each method in the game, you define multiple `CodeVariant's`.
 
 It contains:
 - `initialCode`: The code that is displayed at the beginning of the level. When hitting the Reset button, the user code will be replaced with this code
@@ -10,6 +10,7 @@ It contains:
 
 For each `CodeVariant`, you set a `Chapter number` and `Level number` that refer to a level, from which onwards the CodeVariant is used. If a 'newer' `CodeVariant` exists for a game method, this is used instead.
 
+If a `CodeVariant` needs do be displayed but not changed, it should be set to `readOnly` you can set it automatically in your file for the `CodePiece`. A `CodeVariant` is set to `readOnly` if it only has `solutionCode`
 
 ## Defining a CodePiece
 
@@ -42,7 +43,7 @@ The structure of the files is as follows.
 
 - `°°`
 
-- `initialCode`
+- `initialCode` (This part, as well as the "°°" are missing in a `CodeVariant` that is `readOnly`)
 
 - `°°`
 
