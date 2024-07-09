@@ -8,7 +8,7 @@ Level classes have the naming convention `IPTLevel[Chapter number][Level number]
 Each level implements the following class methods:
 - `asString`: String that contains the name of the level
 - `levelIndex`: The position of the level within its chapter
-- `visibleCodePieces`: A dictionary that contains the methods that are visible in this level
+- `visibleCodePieces`: A dictionary that contains the methods that are visible in this level. They are saved as a Tupel of the Class and method e.g. {{IPTGame. #initialize}. {IPTBall. #initialize}}
 - `description`: a string that is displayed in the ChapterView
 - `explanations`: a collection of strings, that are displayed in the explanationBox in the IPTBrowser
 
