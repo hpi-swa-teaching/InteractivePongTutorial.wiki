@@ -10,7 +10,7 @@ It contains:
 
 For each `CodeVariant`, you set a `Chapter number` and `Level number` that refer to a level, from which onwards the CodeVariant is used. If a 'newer' `CodeVariant` exists for a game method, this is used instead.
 
-If a `CodeVariant` needs do be displayed but not changed, it should be set to `readOnly` you can set it automatically in your file for the `CodePiece`. A `CodeVariant` is set to `readOnly` if it only has `solutionCode`
+If a `CodeVariant` needs do be displayed but not changed, it should be set to `readOnly` you can set it automatically in your file for the `CodePiece`. A `CodeVariant` is set to `readOnly` if it only has `solutionCode`.
 
 ## Defining a CodePiece
 
@@ -43,7 +43,7 @@ The structure of the files is as follows.
 
 - `°°`
 
-- `initialCode` (This part, as well as the "°°" are missing in a `CodeVariant` that is `readOnly`)
+- `initialCode` (This part, as well as the "°°" before is missing in a `CodeVariant` that is `readOnly`)
 
 - `°°`
 
