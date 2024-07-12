@@ -55,6 +55,7 @@ One message per line, if there are multiple arguments, the message may be expand
 
 Always use getters and setters to access variables, even when accessing a variable within the class.
 
+Tests may access their variables directly.
 
 ## General method categories
 
