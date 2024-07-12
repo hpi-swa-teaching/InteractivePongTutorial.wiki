@@ -5,3 +5,5 @@ In this repository, we employ the following coding guidelines and would encourag
 One statement per line, the statement may be multi-line.
 
 Name parameters in squeak-style: `aParameter`, `anInteger`, etc.
+
+One space before an opening bracket and after a closing bracket: `collection do: [:a :b | a + b]`
