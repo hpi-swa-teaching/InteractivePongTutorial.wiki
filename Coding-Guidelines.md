@@ -19,7 +19,7 @@ General form:
 
 `...`
 
-`]`
+`].`
 
 Blocks containing only one statement may be truncated to a single line.
 
@@ -34,3 +34,19 @@ One message per line:
 `  withColor: aColor;`
 
 `  yourself.`
+
+## Messages
+
+Messages are always ended with a period.
+
+One message per line, if there are multiple arguments, the message may be expanded to multiple lines.
+
+## Conditions
+
+`ifTrue`/`ifFalse` moves to next line and is indented:
+
+`(condition)`
+
+`  ifTrue: [foo]`
+
+`  ifFalse: [bar]`
