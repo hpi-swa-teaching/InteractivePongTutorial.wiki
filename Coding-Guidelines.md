@@ -12,6 +12,8 @@ Space around `@`: `(69 @ 420)`
 
 Space after return character `^`
 
+Temporary variable definitions are padded with space: `| tempVar1 tempVar2 |`
+
 ## Blocks
 
 General form:
