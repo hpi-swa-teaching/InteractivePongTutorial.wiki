@@ -16,7 +16,9 @@ Space after return character `^`
 
 General form:
 `collection do: [:i | | temp var |`
+
 `...`
+
 `]`
 
 Blocks containing only one statement may be truncated to a single line.
