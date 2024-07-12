@@ -23,12 +23,6 @@ General form:
 
 Blocks containing only one statement may be truncated to a single line.
 
-## Collections
-
-Elements are separated with a space, a period and a space again:
-
-`{ 1 . 2 . 3 }`
-
 ## Cascades
 
 One message per line:
