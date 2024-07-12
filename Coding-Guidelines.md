@@ -15,9 +15,9 @@ Space after return character `^`
 ## Blocks
 
 General form:
-`collection do: [:i | | temp var |
-...
-]`
+`collection do: [:i | | temp var |`
+`...`
+`]`
 
 Blocks containing only one statement may be truncated to a single line.
 
@@ -25,7 +25,7 @@ Blocks containing only one statement may be truncated to a single line.
 
 One message per line:
 
-`foo new
-  withMessage: aMessage;
-  withColor: aColor;
-  yourself.`
+`foo new`
+`  withMessage: aMessage;`
+`  withColor: aColor;`
+`  yourself.`
