@@ -11,3 +11,13 @@ One space before an opening bracket and after a closing bracket: `collection do:
 Space around `@`: `(69 @ 420)`
 
 Space after return character `^`
+
+## Blocks
+
+General form:
+`collection do: [:i | | temp var |
+...
+]`
+
+Blocks containing only one statement may be truncated to a single line.
+
