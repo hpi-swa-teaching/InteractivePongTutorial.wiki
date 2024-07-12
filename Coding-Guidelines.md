@@ -50,3 +50,15 @@ One message per line, if there are multiple arguments, the message may be expand
 `  ifTrue: [foo]`
 
 `  ifFalse: [bar]`
+
+## Getters/Setters
+
+Always use getters and setters to access variables, even when accessing a variable within the class.
+
+
+## General method categories
+
+Common method categories to be used across classes.
+
+- `initialization`: methods responsible for creating a new instance of a class
+- `accessing`: methods responsible for getting/setting instance variables
