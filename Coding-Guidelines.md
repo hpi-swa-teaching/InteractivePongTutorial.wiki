@@ -21,3 +21,11 @@ General form:
 
 Blocks containing only one statement may be truncated to a single line.
 
+## Cascades
+
+One message per line:
+
+`foo new
+  withMessage: aMessage;
+  withColor: aColor;
+  yourself.`
